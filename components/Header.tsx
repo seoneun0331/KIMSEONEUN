@@ -20,10 +20,10 @@ export default function Header() {
 
         {/* 네비게이션 바 공간 (PC 환경 데스크톱 메뉴) */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600 dark:text-slate-300">
-          <Link href="#" id="header-link-home" className="hover:text-blue-600 transition-colors">홈</Link>
+          <Link href="/" id="header-link-home" className="hover:text-blue-600 transition-colors">홈</Link>
+          <Link href="/game" id="header-link-game" className="hover:text-blue-600 text-blue-600 dark:text-blue-400 font-bold transition-colors">펭귄 게임 🐧</Link>
           <Link href="#" id="header-link-guide" className="hover:text-blue-600 transition-colors">학습 가이드</Link>
           <Link href="#" id="header-link-lessons" className="hover:text-blue-600 transition-colors">수업 정보</Link>
-          {/* // 여기에 새로운 네비게이션 메뉴 컴포넌트(예: 카테고리 드롭다운)를 추가하세요 */}
         </nav>
 
         {/* 우측 로그인 / 회원가입 및 확장 영역 */}
