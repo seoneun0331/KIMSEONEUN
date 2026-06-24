@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-b from-blue-50/50 via-white to-white dark:from-slate-900 dark:via-slate-950 dark:to-slate-950 py-20 sm:py-28 lg:py-32">
@@ -71,16 +73,28 @@ export default function Hero() {
             <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">학생들이 스스로 개념을 점검할 수 있도록 다양한 문항 형식의 퀴즈 컴포넌트를 설계해 보세요.</p>
           </div>
 
-          {/* 카드 3 (새로운 기능 컴포넌트 추가를 유도하는 가이드 플레이스홀더) */}
-          <div className="relative rounded-2xl border border-dashed border-slate-300 bg-slate-50/50 p-6 flex flex-col justify-center items-center text-center dark:border-slate-700 dark:bg-slate-900/20">
-            <div className="text-slate-400 dark:text-slate-500 text-3xl mb-2 font-bold">+</div>
-            <h3 className="text-sm font-semibold text-slate-700 dark:text-slate-300">새 기능 추가하기</h3>
-            <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">이곳에 원하는 교육용 기능의 카드를 추가해 보세요.</p>
-            {/* 
-              // 여기에 새로운 컴포넌트를 추가하세요
-              // 예: <QuizCard /> 또는 <StudentDashboardLink /> 등
-            */}
-          </div>
+          {/* 카드 3 (펭귄 게임 카드) */}
+          <Link 
+            href="/game"
+            id="hero-card-game"
+            className="group relative rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm hover:shadow-md hover:border-blue-300 dark:border-slate-800 dark:bg-slate-900/50 transition-all duration-200"
+          >
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 mb-4 font-bold text-xl group-hover:scale-110 transition-transform">
+              🐧
+            </div>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors flex items-center gap-1.5">
+              아이스 점퍼 펭귄
+              <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20">
+                PLAY
+              </span>
+            </h3>
+            <p className="mt-2 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+              움직이는 유빙 타이밍에 맞춰 점프하는 미니 게임입니다. Supabase 데이터베이스와 연동된 실시간 랭킹을 확인해보세요!
+            </p>
+            <div className="mt-4 flex items-center text-xs font-bold text-blue-600 dark:text-blue-400 group-hover:translate-x-1 transition-transform">
+              게임 플레이하러 가기 &rarr;
+            </div>
+          </Link>
 
         </div>
 
